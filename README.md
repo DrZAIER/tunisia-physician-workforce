@@ -1,8 +1,13 @@
 # Tunisia physician workforce model
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25059588.svg)](https://doi.org/10.5281/zenodo.25059588)
+
 Reproduction package for the manuscript *"Planning Tunisia's physician workforce
 when emigration cannot be measured: a modelling study of retention, return and
 training"*.
+
+Version 1.0.0 is archived at Zenodo under [10.5281/zenodo.25059706](https://doi.org/10.5281/zenodo.25059706).
+The badge above resolves to the latest version.
 
 The model projects Tunisia's practising physician workforce from 2008 to 2040. It
 separates entry into domestic practice from non-entry, splits international

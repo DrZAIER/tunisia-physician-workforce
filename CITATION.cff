@@ -4,6 +4,7 @@ type: software
 title: "Tunisia physician workforce model: reproduction package for a study of retention, return and training under incomplete migration data"
 version: "1.0.0"
 date-released: "2026-12-10"
+doi: "10.5281/zenodo.25059706"
 license: MIT
 authors:
   - family-names: Zaier
