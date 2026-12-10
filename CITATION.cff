@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this model or the accompanying manuscript, please cite both."
+type: software
+title: "Tunisia physician workforce model: reproduction package for a study of retention, return and training under incomplete migration data"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+authors:
+  - family-names: Zaier
+    given-names: Firas
+    orcid: "https://orcid.org/0009-0006-4887-1819"
+  - family-names: Zribi
+    given-names: Mariem
+    orcid: "https://orcid.org/0009-0004-5917-984X"
+repository-code: "https://github.com/DrZAIER/tunisia-physician-workforce"
+keywords:
+  - health workforce
+  - physician migration
+  - Tunisia
+  - health planning
+  - uncertainty analysis
+  - workforce projection
